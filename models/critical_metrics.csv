@@ -1,0 +1,17 @@
+﻿Target,Class,Model,Support,Precision,Recall,F1,F1_macro,Accuracy
+priority,High,LogisticRegression,68,0.2714,0.2794,0.2754,0.4972,0.6135
+priority,High,SGDClassifier,68,0.3659,0.2206,0.2752,0.5092,0.6769
+priority,High,LinearSVC,68,0.375,0.2206,0.2778,0.504,0.6747
+priority,High,rubert-tiny2,68,0.2857,0.3235,0.3034,0.5138,0.6245
+human_escalation,True,LogisticRegression,368,0.879,0.8288,0.8531,0.6654,0.7707
+human_escalation,True,SGDClassifier,368,0.8616,0.8288,0.8449,0.6338,0.7555
+human_escalation,True,LinearSVC,368,0.8536,0.8397,0.8466,0.6222,0.7555
+human_escalation,True,rubert-tiny2,368,0.8686,0.8804,0.8745,0.6715,0.7969
+sentiment,Negative,LogisticRegression,19,0.2308,0.1579,0.1875,0.4861,0.9148
+sentiment,Negative,SGDClassifier,19,0.3333,0.1053,0.16,0.4521,0.9258
+sentiment,Negative,LinearSVC,19,0.25,0.0526,0.087,0.4391,0.9301
+sentiment,Negative,rubert-tiny2,19,0.4,0.1053,0.1667,0.5112,0.9367
+sentiment,Positive,LogisticRegression,12,0.4286,0.25,0.3158,0.4861,0.9148
+sentiment,Positive,SGDClassifier,12,0.4,0.1667,0.2353,0.4521,0.9258
+sentiment,Positive,LinearSVC,12,0.6667,0.1667,0.2667,0.4391,0.9301
+sentiment,Positive,rubert-tiny2,12,1.0,0.25,0.4,0.5112,0.9367

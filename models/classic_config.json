@@ -1,0 +1,6 @@
+{
+  "text_variant_name": "стоп-слова удалены",
+  "text_column": "text_tfidf_no_sw",
+  "remove_stopwords": true,
+  "keep_negations": true
+}

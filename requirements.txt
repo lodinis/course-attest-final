@@ -1,0 +1,26 @@
+# Основные зависимости проекта (Python 3.12)
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+joblib==1.6.0
+
+# NLP и обработка русского текста
+nltk==3.10.4
+
+# Нейросетевое моделирование (PyTorch + HuggingFace Transformers)
+torch==2.16.0
+transformers==5.27.1
+safetensors==0.8.0
+tokenizers==0.23.3
+
+# Визуализация и веб-приложение
+streamlit==1.69.0
+plotly==7.2.0
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Ноутбуки
+jupyter==1.1.1
+ipykernel==7.4.0
+nbconvert==7.18.0

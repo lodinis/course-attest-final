@@ -1,0 +1,21 @@
+﻿Target,Model,F1_macro,F1_weighted,Accuracy
+category,rubert-tiny2,0.5589,0.5788,0.5808
+category,LogisticRegression,0.5334,0.5655,0.5633
+category,LinearSVC,0.52,0.5489,0.5524
+category,SGDClassifier,0.5159,0.5463,0.5524
+category,Всегда частый класс,0.0947,0.1468,0.31
+human_escalation,rubert-tiny2,0.6715,0.7947,0.7969
+human_escalation,LogisticRegression,0.6654,0.7794,0.7707
+human_escalation,SGDClassifier,0.6338,0.7619,0.7555
+human_escalation,LinearSVC,0.6222,0.7584,0.7555
+human_escalation,Всегда частый класс,0.4455,0.7159,0.8035
+priority,rubert-tiny2,0.5138,0.634,0.6245
+priority,SGDClassifier,0.5092,0.6587,0.6769
+priority,LinearSVC,0.504,0.6562,0.6747
+priority,LogisticRegression,0.4972,0.6209,0.6135
+priority,Всегда частый класс,0.2727,0.5662,0.6921
+sentiment,rubert-tiny2,0.5112,0.9189,0.9367
+sentiment,LogisticRegression,0.4861,0.9063,0.9148
+sentiment,SGDClassifier,0.4521,0.9088,0.9258
+sentiment,LinearSVC,0.4391,0.9089,0.9301
+sentiment,Всегда частый класс,0.3217,0.8997,0.9323

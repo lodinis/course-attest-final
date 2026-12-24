@@ -1,0 +1,5 @@
+﻿Model,ms_1_single,ms_1_all4,ms_100_single,ms_100_all4
+LogisticRegression,0.3,1.19,1.2,4.82
+SGDClassifier,0.27,1.09,1.21,4.84
+LinearSVC,0.24,0.95,1.27,5.09
+rubert-tiny2 (CPU),2.19,8.78,68.92,275.68

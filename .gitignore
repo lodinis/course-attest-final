@@ -1,0 +1,22 @@
+# Python / venv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Local HuggingFace / NLTK caches
+.cache/
+
+# Raw/temp outputs
+*.log
+
+# Large transformer weights (see GitHub Releases)
+models/rubert_tiny2_*/
+rubert_tiny2_models.tar.gz

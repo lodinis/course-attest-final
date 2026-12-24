@@ -1,0 +1,157 @@
+﻿Target,Class,Rank,Feature,Weight
+category,ep_issuance_and_app,1,[user],1.3773
+category,ep_issuance_and_app,2,подпись,1.2106
+category,ep_issuance_and_app,3,паспорт,1.0586
+category,ep_issuance_and_app,4,сервис,0.9953
+category,ep_issuance_and_app,5,приложение,0.9777
+category,ep_issuance_and_app,6,[file],0.9112
+category,ep_issuance_and_app,7,выпуска,0.9099
+category,ep_issuance_and_app,8,ключ,0.8452
+category,ep_issuance_and_app,9,сервис идентификации,0.8131
+category,ep_issuance_and_app,10,идентификации,0.8131
+category,ep_issuance_and_app,11,ключей,0.8085
+category,ep_issuance_and_app,12,выпуска ключей,0.8085
+category,filing_and_signing,1,уведомление,1.3138
+category,filing_and_signing,2,нужно,0.9063
+category,filing_and_signing,3,обеспечение,0.6928
+category,filing_and_signing,4,спасибо,0.6509
+category,filing_and_signing,5,создать,0.6381
+category,filing_and_signing,6,14,0.603
+category,filing_and_signing,7,завтра,0.5785
+category,filing_and_signing,8,лицо,0.5654
+category,filing_and_signing,9,ип,0.5498
+category,filing_and_signing,10,подписание,0.5407
+category,filing_and_signing,11,доверенности,0.5372
+category,filing_and_signing,12,здравствуйте,0.521
+category,payments_and_tariffs,1,тарифа,2.4489
+category,payments_and_tariffs,2,тариф,2.0778
+category,payments_and_tariffs,3,тарифы,1.6043
+category,payments_and_tariffs,4,платежный,1.1625
+category,payments_and_tariffs,5,платежный идентификатор,1.1625
+category,payments_and_tariffs,6,оплаты,1.1169
+category,payments_and_tariffs,7,вопрос,1.099
+category,payments_and_tariffs,8,оплатить,1.0615
+category,payments_and_tariffs,9,оплату,0.9722
+category,payments_and_tariffs,10,только,0.9288
+category,payments_and_tariffs,11,убрать,0.919
+category,payments_and_tariffs,12,возможно,0.8952
+category,reg_status_and_suspension,1,день заявка,1.0853
+category,reg_status_and_suspension,2,быстро,0.9403
+category,reg_status_and_suspension,3,долго,0.8448
+category,reg_status_and_suspension,4,справка,0.843
+category,reg_status_and_suspension,5,код,0.8318
+category,reg_status_and_suspension,6,заявка [req],0.8217
+category,reg_status_and_suspension,7,связаться,0.8168
+category,reg_status_and_suspension,8,узнать,0.8156
+category,reg_status_and_suspension,9,статус,0.8085
+category,reg_status_and_suspension,10,проблема,0.7931
+category,reg_status_and_suspension,11,заявкам,0.7884
+category,reg_status_and_suspension,12,реестр,0.7783
+category,tech_and_access,1,не,1.2961
+category,tech_and_access,2,удалить,1.1068
+category,tech_and_access,3,подписать,1.0235
+category,tech_and_access,4,ошибку,0.8643
+category,tech_and_access,5,выдает ошибку,0.8495
+category,tech_and_access,6,день не,0.8433
+category,tech_and_access,7,токеном,0.8316
+category,tech_and_access,8,не могу,0.8221
+category,tech_and_access,9,пожалуйста заявку,0.7939
+category,tech_and_access,10,выдает,0.7772
+category,tech_and_access,11,файл,0.6657
+category,tech_and_access,12,выбрать ключ,0.6359
+priority,High,1,долго,1.3298
+priority,High,2,не,1.2549
+priority,High,3,клиент,1.193
+priority,High,4,сегодня,1.0076
+priority,High,5,подписывали,0.8542
+priority,High,6,очень,0.8397
+priority,High,7,14,0.7924
+priority,High,8,быстро,0.7362
+priority,High,9,пользователь,0.7191
+priority,High,10,недоступен,0.7174
+priority,High,11,день могу,0.7074
+priority,High,12,не могу,0.7039
+priority,Low,1,спасибо,2.0073
+priority,Low,2,подскажите,1.2235
+priority,Low,3,ип,1.1263
+priority,Low,4,заявку,0.9165
+priority,Low,5,удалить,0.9121
+priority,Low,6,лицо,0.804
+priority,Low,7,регистрация,0.7611
+priority,Low,8,галку,0.7325
+priority,Low,9,скажите пожалуйста,0.7118
+priority,Low,10,договор,0.6676
+priority,Low,11,благодарю,0.663
+priority,Low,12,повторно,0.6625
+priority,Medium,1,[user],0.8712
+priority,Medium,2,[file],0.8302
+priority,Medium,3,клиенту,0.7347
+priority,Medium,4,[req],0.658
+priority,Medium,5,заявке [req],0.6043
+priority,Medium,6,компания,0.5816
+priority,Medium,7,уведомление,0.5754
+priority,Medium,8,партнерская,0.5745
+priority,Medium,9,партнерская компания,0.5745
+priority,Medium,10,партнера,0.5673
+priority,Medium,11,день [user],0.5615
+priority,Medium,12,номер,0.5041
+sentiment,Negative,1,снова,1.5389
+sentiment,Negative,2,клиент,1.3858
+sentiment,Negative,3,долго,1.3448
+sentiment,Negative,4,приложение подписи,1.1863
+sentiment,Negative,5,хотя,1.1195
+sentiment,Negative,6,проблемы,1.0916
+sentiment,Negative,7,почему,1.0507
+sentiment,Negative,8,не,1.0488
+sentiment,Negative,9,подписывали,1.0217
+sentiment,Negative,10,[req] [req],1.0188
+sentiment,Negative,11,обеспечения,0.997
+sentiment,Negative,12,день почему,0.9753
+sentiment,Neutral,1,[file],0.8366
+sentiment,Neutral,2,подпись,0.6798
+sentiment,Neutral,3,заявление,0.5757
+sentiment,Neutral,4,подскажите,0.499
+sentiment,Neutral,5,договор,0.4858
+sentiment,Neutral,6,это,0.4427
+sentiment,Neutral,7,документы,0.4004
+sentiment,Neutral,8,уведомление,0.3855
+sentiment,Neutral,9,[id],0.3851
+sentiment,Neutral,10,заявления,0.3792
+sentiment,Neutral,11,нужно,0.3518
+sentiment,Neutral,12,подписать,0.3475
+sentiment,Positive,1,могла,2.0536
+sentiment,Positive,2,спасибо большое,1.9125
+sentiment,Positive,3,большое,1.9125
+sentiment,Positive,4,клиент [user],1.8784
+sentiment,Positive,5,спасибо,1.298
+sentiment,Positive,6,спасибо огромное,1.1504
+sentiment,Positive,7,огромное,1.0853
+sentiment,Positive,8,утро [operator],0.9896
+sentiment,Positive,9,могли,0.936
+sentiment,Positive,10,услуги,0.8932
+sentiment,Positive,11,работать,0.8726
+sentiment,Positive,12,клиент,0.8546
+human_escalation,False,1,уведомление,1.6338
+human_escalation,False,2,спасибо,1.4319
+human_escalation,False,3,лицо,1.0828
+human_escalation,False,4,здравствуйте,0.9938
+human_escalation,False,5,подписание,0.9907
+human_escalation,False,6,нужно,0.9484
+human_escalation,False,7,завтра,0.9136
+human_escalation,False,8,объект,0.8843
+human_escalation,False,9,доверенности,0.861
+human_escalation,False,10,почту,0.8349
+human_escalation,False,11,заявления,0.8304
+human_escalation,False,12,необходимо,0.8173
+human_escalation,True,1,не,1.3565
+human_escalation,True,2,[user],1.1271
+human_escalation,True,3,[file],1.0311
+human_escalation,True,4,обработки,1.0069
+human_escalation,True,5,выпуска ключей,0.9257
+human_escalation,True,6,ключей,0.9257
+human_escalation,True,7,сервис,0.8973
+human_escalation,True,8,центр,0.8315
+human_escalation,True,9,центр обработки,0.8315
+human_escalation,True,10,сервис выпуска,0.7403
+human_escalation,True,11,данные,0.7241
+human_escalation,True,12,тарифа,0.6929
