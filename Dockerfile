@@ -19,6 +19,14 @@ COPY app/ ./app/
 COPY data/tickets_real.csv ./data/tickets_real.csv
 COPY models/ ./models/
 
+ARG MODELS_URL=https://github.com/lodinis/course-attest-final/releases/download/models-v1/rubert_tiny2_models.tar.gz
+RUN python -c "import tarfile, urllib.request; \
+urllib.request.urlretrieve('${MODELS_URL}', '/tmp/rubert_tiny2_models.tar.gz'); \
+tf = tarfile.open('/tmp/rubert_tiny2_models.tar.gz', 'r:gz'); \
+tf.extractall('/app/models', filter='data'); \
+tf.close()" && \
+    rm /tmp/rubert_tiny2_models.tar.gz
+
 EXPOSE 8501
 
 CMD ["streamlit", "run", "app/streamlit_app.py", "--server.address=0.0.0.0", "--server.port=8501"]

@@ -12,3 +12,5 @@ __pycache__/
 *.pdf
 *.md
 notebooks/
+models/rubert_tiny2_*/
+rubert_tiny2_models.tar.gz
